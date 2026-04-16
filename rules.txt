@@ -1,0 +1,18 @@
+Welcome to the Terminal Adventure Game!
+
+Your goal is to find the stolen treasure hidden in this computer system.
+
+Commands you need to know:
+1. ls  - List the files and folders in your current location.
+2. cd  - Change your location (move into a folder).
+3. pwd - Show your current location in the folder structure.
+4. less - Open and read a file.
+
+How to play:
+- Use 'cd' to move into folders.
+- Use 'ls' to see what is in a folder.
+- Use 'pwd' to check where you are.
+- Use 'less filename' to read files and find items and clues.
+
+The thief left traps and false clues, so pay attention to details in the files.
+Good luck!
